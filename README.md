@@ -2,7 +2,7 @@
 
 Teste de segurança em dois sistemas propositalmente vulneráveis, feito em laboratório local.
 
-- **Aluno:** Mateus Damaceno Schineider — trabalho individual (autorizado pelo professor)
+- **Aluno:** Mateus Damaceno Schineider — trabalho individual (não busquei um grupo)
 - **GROUP_ID:** 2026230176
 - **Disciplina:** Segurança em Computação 2026/2 — Prof. Rodolfo da Silva Villaça (UFES/PPGI)
 - **Relatório:** [`relatorio.md`](relatorio.md)
