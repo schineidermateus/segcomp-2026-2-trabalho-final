@@ -6,7 +6,7 @@ Teste de segurança em dois sistemas propositalmente vulneráveis, feito em labo
 - **GROUP_ID:** 2026230176
 - **Disciplina:** Segurança em Computação 2026/2 — Prof. Rodolfo da Silva Villaça (UFES/PPGI)
 - **Relatório:** [`relatorio.md`](relatorio.md)
-- **Vídeo (≤5 min):** _[colar o link aqui depois de gravar — YouTube não listado ou Google Drive]_
+- **Vídeo (≤5 min):** _[falta gravar]_
 
 **Uso de IA:** não rodei o agente autônomo CAI. Usei um assistente de IA hospedado (Claude,
 pelo Claude Code) como apoio para ler o código, levantar hipóteses e organizar scripts e texto;
