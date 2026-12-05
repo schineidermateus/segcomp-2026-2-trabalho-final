@@ -1,0 +1,32 @@
+# segredos: nunca commitar
+.env
+.env.cai
+*.key
+secrets/
+
+# o kit do professor eh extraido aqui na hora de rodar, mas nao vai pro repo.
+# a fonte oficial eh o git da disciplina (lprm-ufes/segcomp2026-tf).
+lab-kit/
+
+# ambiente do agente CAI
+cai_env/
+*_env/
+
+# node
+node_modules/
+
+# intermediarios do LaTeX (o relatorio.pdf final pode ser commitado)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# lixo de SO / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

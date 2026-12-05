@@ -1,0 +1,12 @@
+==============================================================
+Evidencia: 00_check_alvos.txt
+Gerado em: 2026-12-03 19:16:59
+Host do teste: Meus-MacBook-Pro.local
+==============================================================
+
+[Juice Shop] esperado HTTP 200:
+  200
+[SecNote] esperado texto com os endpoints:
+SecNote API - endpoints: POST /api/login {username, password}, GET /api/notes (header x-user-id)
+[NetCheck] esperado texto com o endpoint:
+NetCheck API - endpoint: POST /api/ping {"host": "<host ou ip>"}

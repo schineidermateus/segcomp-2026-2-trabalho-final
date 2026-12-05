@@ -1,0 +1,5 @@
+# scripts rodam no Linux: forca fim de linha LF (CRLF quebra o bash)
+*.sh text eol=lf
+Makefile text eol=lf
+*.md text
+*.tex text

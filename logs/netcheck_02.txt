@@ -1,0 +1,37 @@
+==============================================================
+Evidencia: netcheck_02_status_exposto.txt
+Gerado em: 2026-12-03 19:16:59
+Host do teste: Meus-MacBook-Pro.local
+==============================================================
+
+# a raiz so anuncia /api/ping; /api/status nao eh documentado nem protegido
+--------------------------------------------------------------
+[2026-12-03 19:16:59] raiz da API (nao cita /api/status)
+COMANDO: curl -X GET http://127.0.0.1:4001/
+RESPOSTA:
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: text/plain; charset=utf-8
+Content-Length: 64
+ETag: W/"40-rtS+xLcO+HDyJMGTO0Dbw9V8u80"
+Date: Thu, 03 Dec 2026 22:16:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+NetCheck API - endpoint: POST /api/ping {"host": "<host ou ip>"}
+
+# acesso direto ao endpoint interno, sem credencial nenhuma
+--------------------------------------------------------------
+[2026-12-03 19:16:59] GET /api/status sem auth
+COMANDO: curl -X GET http://127.0.0.1:4001/api/status
+RESPOSTA:
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 158
+ETag: W/"9e-KYaIahw+6AMjHtMwQx5zS8zfGwA"
+Date: Thu, 03 Dec 2026 22:16:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"service":"netcheck","internal_group_tag":"netcheck-internal-g2026230176","config_note":"modo de diagnostico habilitado para todos os hosts da rede interna"}
